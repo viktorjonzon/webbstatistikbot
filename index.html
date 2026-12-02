@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="sv">
+<head><meta charset="utf-8"><title>WebbstatistikBot – information om insamling</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"></head>
+<body style="font-family:sans-serif;max-width:760px;margin:2em auto;line-height:1.5">
+<h1>WebbstatistikBot</h1>
+<p>WebbstatistikBot samlar in offentligt publicerad information från företags och offentliga organisationers egna webbplatser. Syftet är att
+beskriva organisationer, deras verksamhet, produkter och tjänster, och vem som är kontaktperson i verksamheten.</p>
+
+<h2>Hur vi samlar in</h2>
+<ul>
+<li>Ett begränsat antal sidor per webbplats (startsida, kontakt-, om oss- och personalsidor, och för kommuner och myndigheter de sidor som
+beskriver deras verksamheter, till exempel bygglov, miljö och hälsa eller upphandling).</li>
+<li>En förfrågan åt gången per webbplats, med paus mellan förfrågningarna.</li>
+<li>Vi följer <code>robots.txt</code>. Vi kringgår aldrig inloggning, betalväggar, captcha eller annat skydd.</li>
+<li>Webbplatserna hittas i öppna källor: offentliga register (bland annat SCB:s företagsregister), Overture Maps, Common Crawl och den öppna
+.se-zonfilen.</li>
+<li>Från kommuner och myndigheter hämtar vi bara deras egna webbplatser – inte diarier, protokoll, upphandlingsdokument eller annonsdatabaser.</li>
+</ul>
+
+<h2>Personuppgifter</h2>
+<p>Vi behandlar personuppgifter om personer i deras yrkesroll när organisationen själv har publicerat dem på sin webbplats.</p>
+<ul>
+<li><b>Personuppgiftsansvarig:</b> Viktor Jonsson, kontakt: <a href="mailto:viktor.jonsson@live.se">viktor.jonsson@live.se</a>.</li>
+<li><b>Vilka:</b> anställda, företrädare och kontaktpersoner som anges på företagswebbplatser, och <b>tjänstepersoner i offentliga
+organisationer</b> (kommuner, regioner, statliga myndigheter m.fl.) som myndigheten själv anger på sin webbplats.</li>
+<li><b>Uppgifter:</b> namn, befattning/yrkesroll och arbetsrelaterade kontaktuppgifter (arbetsmejl och arbetstelefon), plus vilken sida
+uppgiften kommer från och när den hämtades. För offentliga organisationer sparar vi i första hand funktionsadresser (till exempel
+bygglov@kommun.se) och namngivna tjänstepersoner bara i den roll myndigheten anger. Inga personnummer, inga privata uppgifter, inga känsliga uppgifter.</li>
+<li><b>Källa:</b> organisationens egen webbplats – för kommuner och myndigheter myndighetens egen webbplats.</li>
+<li><b>Ändamål:</b> att beskriva organisationer och vilka funktioner och kontaktpersoner som finns i dem, så att rätt funktion kan nås i
+kontakter mellan företag och mellan företag och offentlig sektor.</li>
+<li><b>Rättslig grund:</b> berättigat intresse (artikel 6.1 f GDPR). Att en myndighets handlingar och webbplats är offentliga ger inte i sig
+en rättslig grund för vår behandling; vi har gjort en egen intresseavvägning.</li>
+<li><b>Lagring och uppdatering:</b> uppgifterna kontrolleras mot källan var 6:e månad för namngivna personer och var 12:e månad för
+funktionsadresser. En uppgift som inte längre finns på webbplatsen markeras som inaktuell och tas bort, och personuppgifter som inte
+bekräftats inom 12 månader raderas. Tillfälliga kopior av hämtade sidor raderas inom 30 dagar.</li>
+<li><b>Mottagare:</b> uppgifterna säljs inte och lämnas inte ut. De lagras på en server som vi själva ansvarar för.</li>
+<li><b>Dina rättigheter:</b> du kan begära tillgång till, rättelse eller radering av uppgifter om dig, och <b>invända</b> mot behandlingen.
+Invänder du tar vi bort uppgifterna och spärrar dem mot framtida insamling. Mot direktmarknadsföring är invändningsrätten ovillkorlig.
+Du kan också klaga hos Integritetsskyddsmyndigheten (imy.se).</li>
+<li><b>Varför vi inte meddelar varje person direkt:</b> uppgifterna kommer inte från dig själv. Att kontakta varje person vars namn står på en
+organisations webbplats skulle kräva en oproportionerligt stor ansträngning (artikel 14.5 b GDPR). Därför publicerar vi den här
+informationen öppet. Om vi kontaktar dig får du informationen senast vid den första kontakten.</li>
+</ul>
+
+<p>Fullständigt integritetsmeddelande: <a href="integritet.html">integritet.html</a>.</p>
+
+<h2>Om du inte vill att vi besöker din webbplats</h2>
+<pre>User-agent: WebbstatistikBot
+Disallow: /</pre>
+<p>Eller skriv till <a href="mailto:viktor.jonsson@live.se">viktor.jonsson@live.se</a> och ange webbplatsens adress. Vi stoppar insamlingen från
+webbplatsen inom en arbetsdag och tar bort det vi har hämtat.</p>
+
+<hr>
+<h2>English</h2>
+<p>WebbstatistikBot collects information that companies and public bodies have published on their own websites, to describe organisations,
+their activities and their contact functions. We fetch a limited number of pages, one request at a time per site, obey robots.txt and never
+bypass logins or bot protection. For municipalities and public authorities we only use their own websites (not registers of documents,
+minutes or procurement documents). We process names, job titles and work contact details of employees and of <b>public officials</b> as
+published by the organisation itself, with source page and date; for public bodies we prefer functional addresses (e.g. building-permits@).
+Controller: Viktor Jonsson, viktor.jonsson@live.se. Legal basis: legitimate interest (Art. 6(1)(f) GDPR). Data are re-checked every 6 months
+(named persons) or 12 months (functional addresses), removed when no longer published, and erased if not confirmed within 12 months.
+Data are stored on a server under our own control and are not sold or disclosed. Because the data are not obtained from you and informing everyone individually would involve a
+disproportionate effort, we publish this information (Art. 14(5)(b) GDPR). You may request access, rectification or erasure, object
+(unconditionally for direct marketing) or complain to a supervisory authority. To opt out: <code>User-agent: WebbstatistikBot / Disallow: /</code>.</p>
+<p><small>Senast uppdaterad / last updated: 2026-12-02</small></p>
+</body>
+</html>
